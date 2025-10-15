@@ -1,0 +1,12 @@
+# Node
+node_modules/
+dist/
+build/
+.DS_Store
+.env
+/.idea
+.vscode/
+npm-debug.log
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
